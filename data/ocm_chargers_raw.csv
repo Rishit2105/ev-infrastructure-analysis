@@ -1,0 +1,69 @@
+country_name,iso2_code,total_chargers,fast_chargers,slow_chargers
+Aland Islands,AX,1,0,1
+Argentina,AR,25,0,25
+Australia,AU,23,0,23
+Austria,AT,2,0,2
+Azerbaijan,AZ,248,0,248
+Belarus,BY,1,0,1
+Belgium,BE,4,0,4
+Brazil,BR,189,0,189
+Bulgaria,BG,2,0,2
+Canada,CA,688,0,688
+Chile,CL,4,0,4
+China,CN,2,0,2
+Colombia,CO,23,0,23
+Croatia,HR,1,0,1
+Cyprus,CY,1,0,1
+Czech Republic,CZ,12,0,12
+Denmark,DK,3,0,3
+Dominican Republic,DO,1,0,1
+Ecuador,EC,2,0,2
+Egypt,EG,11,0,11
+Finland,FI,6,0,6
+France,FR,1626,0,1626
+Germany,DE,51,0,51
+Greece,GR,9,0,9
+Guatemala,GT,2,0,2
+Hungary,HU,5,0,5
+India,IN,128,0,128
+Indonesia,ID,515,0,515
+"Iran, Islamic Republic Of",IR,138,0,138
+Ireland,IE,260,0,260
+Israel,IL,15,0,15
+Italy,IT,71,0,71
+Kosovo,XK,2,0,2
+Latvia,LV,1,0,1
+Liechtenstein,LI,4,0,4
+Lithuania,LT,597,0,597
+Luxembourg,LU,1,0,1
+Malaysia,MY,123,0,123
+Mexico,MX,3,0,3
+"Moldova, Republic Of",MD,1,0,1
+Morocco,MA,3,0,3
+Myanmar,MM,1,0,1
+Netherlands,NL,16,0,16
+New Zealand,NZ,1,0,1
+Pakistan,PK,15,0,15
+Panama,PA,48,0,48
+Paraguay,PY,4,0,4
+Peru,PE,2,0,2
+Philippines,PH,204,0,204
+Poland,PL,4,0,4
+Portugal,PT,8,0,8
+Romania,RO,10,0,10
+Russian Federation,RU,40,0,40
+Saudi Arabia,SA,1,0,1
+Serbia,RS,4,0,4
+Singapore,SG,1,0,1
+Slovakia,SK,3,0,3
+Slovenia,SI,20,0,20
+South Africa,ZA,342,0,342
+Spain,ES,1499,0,1499
+Sri Lanka,LK,4,0,4
+Switzerland,CH,15,0,15
+Turkey,TR,371,0,371
+Ukraine,UA,1,0,1
+United Arab Emirates,AE,1,0,1
+United Kingdom,GB,33,0,33
+United States,US,2524,0,2524
+Uruguay,UY,24,0,24
